@@ -1,0 +1,14 @@
+# data that can be regenerated
+data/images/
+
+# models and training outputs
+*.pt
+*.pth
+runs/
+checkpoints/
+
+# Python / tools
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.vscode/
